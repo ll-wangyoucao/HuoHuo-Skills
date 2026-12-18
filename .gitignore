@@ -1,0 +1,24 @@
+# Local agent and editor state
+.agents/
+.codex/
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local-only inputs, credentials and generated runs
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+auth.json
+*.log
+*.sqlite*
+*.zip
+/private/
+/tests/runs/
+__pycache__/
+*.py[cod]
