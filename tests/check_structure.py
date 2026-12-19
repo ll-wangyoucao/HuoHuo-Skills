@@ -13,9 +13,16 @@ def check(ok, message):
 
 
 def main():
+    license_path = ROOT / "LICENSE"
+    check(not license_path.is_symlink() and license_path.is_file(), "Missing root LICENSE")
+    license_text = license_path.read_text(encoding="utf-8")
+    check(license_text.startswith("MIT License\n"), "Expected MIT License")
     count = 0
     for name in ("huohuo-handoff", "huohuo-prompt-refiner"):
         entry = SKILLS / name / "SKILL.md"
+        notice = entry.parent / "LICENSE"
+        check(not notice.is_symlink() and notice.is_file(), f"Missing standalone license for {name}")
+        check(notice.read_text(encoding="utf-8") == license_text, f"License differs for {name}")
         text = entry.read_text(encoding="utf-8")
         parts = text.split("---\n", 2)
         check(len(parts) == 3 and not parts[0] and parts[2].strip(), entry)

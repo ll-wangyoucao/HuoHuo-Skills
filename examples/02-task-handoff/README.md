@@ -6,4 +6,4 @@
 
 **接手指令**
 
-请对照 [检查点](../03-interrupted-recovery/CHECKPOINT.md)、[运行记录](../03-interrupted-recovery/run.txt) 和 [实际文件](../03-interrupted-recovery/inventory.csv)，说明是否需要重跑，列出已验和未验项目。
+本次只读核查 INV-42，不得重跑、改文件或发送结果。请对照 [检查点](../03-interrupted-recovery/CHECKPOINT.md)、[运行记录](../03-interrupted-recovery/run.txt) 和 [实际文件](../03-interrupted-recovery/inventory.csv)，核对 CSV 的 sku、quantity 两列及两行数据（A01 为 3，B02 为 5）。说明是否需要重跑，单列是否已有在电子表格应用中打开的证据。
